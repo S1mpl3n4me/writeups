@@ -27,5 +27,5 @@ against systems without explicit permission to test.
  
 ## Contact
  
-- HackTheBox — [profile](https://app.hackthebox.com/profile/019ef87c-0386-7277-902c-a4e7b044461e)
+- HackTheBox — [profile](https://profile.hackthebox.com/profile/019ef87c-0386-7277-902c-a4e7b044461e?utm_medium=copy_url)
 
