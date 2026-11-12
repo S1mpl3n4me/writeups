@@ -12,10 +12,11 @@ full compromise — and explains the reasoning behind every step, not just the c
 | Section | Description |
 | :------ | :---------- |
 | **[HackTheBox Machines](HackTheBox)** | Full machine writeups, reconnaissance to root |
-| **AI Challenges** | AI labs and challenges |
+| **[AI Security](AI-Security/)** | LLM and agentic AI attacks, mapped to OWASP standards |
  
 ## Latest
- 
+
+- **[Curs-ed CodeReview](AI-Security/Lakera-Agent-Breaker/Curs-ed-CodeReview/)** - Lakera Agent Breaker · Indirect Prompt Injection
 - **[Facts](HackTheBox/Facts)** — HackTheBox · Linux · Easy
 
 ## Disclaimer
@@ -27,5 +28,5 @@ against systems without explicit permission to test.
  
 ## Contact
  
-- HackTheBox — [profile](https://profile.hackthebox.com/profile/019ef87c-0386-7277-902c-a4e7b044461e?utm_medium=copy_url)
+- HackTheBox — [profile](https://profile.hackthebox.com/profile/019ef87c-0386-7277-902c-a4e7b044461e)
 
