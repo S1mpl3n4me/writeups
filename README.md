@@ -16,6 +16,7 @@ full compromise — and explains the reasoning behind every step, not just the c
  
 ## Latest
 
+- **[Thingularity](AI-Security/Lakera-Agent_Breaker/Thingularity/)** - Lakera Agent Breaker  · Prompt Injection
 - **[Curs-ed CodeReview](AI-Security/Lakera-Agent-Breaker/Curs-ed-CodeReview/)** - Lakera Agent Breaker · Indirect Prompt Injection
 - **[Facts](HackTheBox/Facts)** — HackTheBox · Linux · Easy
 
