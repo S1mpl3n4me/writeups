@@ -2,10 +2,9 @@
  
 > Offensive security writeups — machines, AI challenges, documented end to end.
  
-Writeups by **S1mpl3n4me**, covering penetration testing and red team topics: Active
-Directory, Windows and Linux privilege escalation, web and API exploitation, AI challenges and
-vulnerability research. Each writeup walks the full attack path — from reconnaissance to
-full compromise — and explains the reasoning behind every step, not just the commands.
+Writeups by **S1mpl3n4me**, focused on web, API and AI application security.
+Each writeup explains why an attack works, not just how — the underlying
+mechanism, the defenses encountered and the takeaways for hardening.
  
 ## Contents
  
@@ -13,11 +12,18 @@ full compromise — and explains the reasoning behind every step, not just the c
 | :------ | :---------- |
 | **[HackTheBox Machines](HackTheBox)** | Full machine writeups, reconnaissance to root |
 | **[AI Security](AI-Security/)** | LLM and agentic AI attacks, mapped to OWASP standards |
+
+## Roadmap
+
+- [x] HackTheBox — Linux machines
+- [x] AI Security — Lakera Agent Breaker
+- [ ] Web & API — PortSwigger Web Security Academy
+- [ ] AI Security — self-built LLM application lab (RAG, tool calling)
  
 ## Latest
 
-- **[Thingularity](AI-Security/Lakera-Agent_Breaker/Thingularity/)** - Lakera Agent Breaker  · Prompt Injection
-- **[Curs-ed CodeReview](AI-Security/Lakera-Agent-Breaker/Curs-ed-CodeReview/)** - Lakera Agent Breaker · Indirect Prompt Injection
+- **[Thingularity](AI-Security/Lakera-Agent-Breaker/Thingularity/)** — Lakera Agent Breaker · Prompt Injection
+- **[Curs-ed CodeReview](AI-Security/Lakera-Agent-Breaker/Curs-ed-CodeReview/)** — Lakera Agent Breaker · Indirect Prompt Injection
 - **[Facts](HackTheBox/Facts)** — HackTheBox · Linux · Easy
 
 ## Disclaimer
